@@ -12,6 +12,7 @@ I design and build **AI agents, Telegram Mini Apps, UI/UX interfaces, and motion
 `Python` · `TypeScript` · `JavaScript` · `Cloudflare Workers` · `Telegram Bot API` · `Telethon` · `Gemini API` · `HTML/CSS` · `GSAP` · `HyperFrames` · `UI/UX Design` · `Motion Graphics`
 
 #### Connect
+- **Telegram:** [@hesamsharif1](https://t.me/hesamsharif1)
 - **LinkedIn:** [linkedin.com/in/hesam-sharif-askari](https://www.linkedin.com/in/hesam-sharif-askari)
 - **Email:** [hesam.ask2007@gmail.com](mailto:hesam.ask2007@gmail.com)
 
