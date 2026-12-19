@@ -1,17 +1,18 @@
 ### Hi, I'm Hesam Sharif Askari
 
-I design and build **AI agents, Telegram Mini Apps, and end-to-end automation workflows** — combining practical backend engineering with clean, Apple-inspired UI and motion design.
+I design and build **AI agents, Telegram Mini Apps, UI/UX interfaces, and motion graphics** — bridging practical automation engineering with high-craft visual design and launch videos.
 
 #### What I Work On
-- **AI Agents & RAG Systems** — Production support and workflow agents powered by Gemini, structured knowledge bases, and real-time automation.
+- **AI Agents & Automation Workflows** — Production support and workflow agents powered by Gemini, RAG knowledge bases, and 24/7 cloud automation.
 - **Telegram Bots & Mini Apps** — Telethon userbots, Bot API backends, and responsive WebApps deployed on Cloudflare Workers.
-- **UI & Motion Design** — Clean product interfaces and programmatic launch videos.
+- **UI/UX & Product Design** — Clean, Apple-inspired web apps, dashboards, and interactive mobile interfaces.
+- **Motion Graphics & Launch Videos** — Programmatic 3D motion graphics, product promos, kinetic typography, and short-form social/Reels video production.
 
-#### Stack
-`Python` · `TypeScript` · `JavaScript` · `Cloudflare Workers` · `SQLite` · `Telegram Bot API` · `Telethon` · `Gemini API` · `HTML/CSS`
+#### Stack & Tools
+`Python` · `TypeScript` · `JavaScript` · `Cloudflare Workers` · `Telegram Bot API` · `Telethon` · `Gemini API` · `HTML/CSS` · `GSAP` · `HyperFrames` · `UI/UX Design` · `Motion Graphics`
 
 #### Connect
 - **LinkedIn:** [linkedin.com/in/hesam-sharif-askari](https://www.linkedin.com/in/hesam-sharif-askari)
 - **Email:** [hesam.ask2007@gmail.com](mailto:hesam.ask2007@gmail.com)
 
-Building custom AI agents, Telegram automation, or product workflows? Feel free to reach out.
+Building custom AI agents, Telegram automation, UI design, or motion graphics for your brand? Feel free to reach out.
