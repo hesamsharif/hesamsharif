@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hi, I'm Hesam Sharif Askari
 
-<!--
-**hesamssjdbsj/hesamssjdbsj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I design and build **AI agents, Telegram Mini Apps, and end-to-end automation workflows** — combining practical backend engineering with clean, Apple-inspired UI and motion design.
 
-Here are some ideas to get you started:
+#### What I Work On
+- **AI Agents & RAG Systems** — Production support and workflow agents powered by Gemini, structured knowledge bases, and real-time automation.
+- **Telegram Bots & Mini Apps** — Telethon userbots, Bot API backends, and responsive WebApps deployed on Cloudflare Workers.
+- **UI & Motion Design** — Clean product interfaces and programmatic launch videos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Stack
+`Python` · `TypeScript` · `JavaScript` · `Cloudflare Workers` · `SQLite` · `Telegram Bot API` · `Telethon` · `Gemini API` · `HTML/CSS`
+
+#### Open to Collaborate
+Building custom AI agents, Telegram automation, or product workflows? Feel free to reach out.
