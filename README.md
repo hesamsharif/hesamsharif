@@ -13,6 +13,7 @@ I design and build **AI agents, Telegram Mini Apps, UI/UX interfaces, and motion
 
 #### Connect
 - **Telegram:** [@hesamsharif1](https://t.me/hesamsharif1)
+- **X (Twitter):** [@Hesam_sh007](https://x.com/Hesam_sh007)
 - **LinkedIn:** [linkedin.com/in/hesam-sharif-askari](https://www.linkedin.com/in/hesam-sharif-askari)
 - **Email:** [hesam.ask2007@gmail.com](mailto:hesam.ask2007@gmail.com)
 
