@@ -10,5 +10,8 @@ I design and build **AI agents, Telegram Mini Apps, and end-to-end automation wo
 #### Stack
 `Python` · `TypeScript` · `JavaScript` · `Cloudflare Workers` · `SQLite` · `Telegram Bot API` · `Telethon` · `Gemini API` · `HTML/CSS`
 
-#### Open to Collaborate
+#### Connect
+- **LinkedIn:** [linkedin.com/in/hesam-sharif-askari](https://www.linkedin.com/in/hesam-sharif-askari)
+- **Email:** [hesam.ask2007@gmail.com](mailto:hesam.ask2007@gmail.com)
+
 Building custom AI agents, Telegram automation, or product workflows? Feel free to reach out.
